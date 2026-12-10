@@ -12,7 +12,7 @@ openssl genpkey -algorithm ML-DSA-65 -out MyRootCA.key
 # Generar certificado autofirmado de CA raíz (MyRootCA.pem)
 # CN y SAN adaptados a hackingyseguridad.es
 openssl req -x509 -new -key MyRootCA.key -days 1024 -out MyRootCA.pem \
-  -subj '/CN=hackingyseguridad.es/O=Hacking y Seguridad/C=ES' \
+  -subj '/CN=hackingyseguridad.es/O=HACKING Y SEGURIDAD .COM/C=ES' \
   -addext 'subjectAltName=DNS:hackingyseguridad.es,DNS:www.hackingyseguridad.es' \
   -addext 'basicConstraints=critical,CA:TRUE' \
   -addext 'keyUsage=critical,keyCertSign,cRLSign'
